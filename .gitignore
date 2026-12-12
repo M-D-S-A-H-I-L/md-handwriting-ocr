@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+
+# Large dataset (users auto-download via step1_data.py)
+data/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Helper script (optional)
+create_readme.py
